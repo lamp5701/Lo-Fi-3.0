@@ -422,7 +422,7 @@ juce::File LoFiAudioProcessor::getPresetDirectory()
     return dir;
 }
 
-bool LoFiAudioProcessor::savePresetToDisk(const juce::String& presetName) const
+bool LoFiAudioProcessor::savePresetToDisk(const juce::String& presetName)
 {
     auto cleanName = presetName.trim();
     if (cleanName.isEmpty())
